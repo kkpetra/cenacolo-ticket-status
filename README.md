@@ -1,2 +1,4 @@
 # cenacolo-ticket-status
-Live availability status for two English guided-tour tickets on 2026-10-02.
+意大利旅游《最后的晚餐》余票监测
+
+https://kkpetra.github.io/cenacolo-ticket-status/?utm_source=chatgpt.com
